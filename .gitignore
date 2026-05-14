@@ -1,0 +1,25 @@
+# Obsidian — per-machine UI state, plugin configs, workspace
+.obsidian/
+.obsidian-mobile/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# In-progress drafts (don't track until promoted to a real file)
+drafts/
+
+# Trash / scratch
+*.tmp
+*.bak
+*.orig
